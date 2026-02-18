@@ -1,0 +1,40 @@
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.stopwatch-card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    width:400px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+#display{
+    font-size:2.5rem;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin:20px 0;
+}
+
+.lap-container{
+    max-height:150px;
+    overflow-y:auto;
+    margin-top:20px;
+    text-align:left;
+}
+
+.lap-item{
+    background:rgba(255,255,255,0.2);
+    padding:5px 10px;
+    border-radius:10px;
+    margin-bottom:5px;
+}
